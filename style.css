@@ -1,16 +1,3 @@
-body {
-   background-color: rgb(171, 176, 205); 
-}
-.cabeçalho {
-margin-bottom: 0px;
-display:flex;
-justify-content: space-around;
-align-items: center;
-border: 2px solid green;
-background-image: url(wp9212011.jpg);
-background-size: cover;
-background-position: 50% 75%;
-}
 
 /* Configurações gerais */
 * {
@@ -20,75 +7,77 @@ background-position: 50% 75%;
 }
 
 body {
-    background-color: #17121f;
-    color: white;
     font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #4a2635;
 }
 
 /* Cabeçalho */
 .cabeçalho {
-    background: linear-gradient(90deg, #5e247c, #bd4b91);
+    background-color: #d87093;
+    color: white;
+    padding: 20px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 20px 50px;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
 }
 
 .cabeçalho h1 {
-    font-size: 32px;
-    color: white;
+    font-size: 35px;
 }
 
 .cabeçalho img {
-    width: 80px;
-    height: 80px;
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
     border-radius: 50%;
-    object-fit: cover;
 }
 
 /* Conteúdo principal */
 main {
-    padding: 40px 30px;
+    padding: 35px 20px;
+    text-align: center;
 }
 
 main > h1 {
-    text-align: center;
-    color: #e88ac4;
-    font-size: 35px;
-    margin-bottom: 35px;
+    color: #c44d78;
+    font-size: 32px;
+    margin-bottom: 30px;
 }
 
-/* Organização dos filmes */
+/* Área dos filmes */
 .filmes {
     display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: stretch;
     flex-wrap: wrap;
-    gap: 30px;
+    gap: 25px;
 }
 
 /* Cards dos filmes */
 .filme-1,
 .filme-2,
 .filme-3 {
-    background-color: #2b2035;
+    background-color: white;
     width: 300px;
     padding: 20px;
     border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 4px 15px rgba(207, 89, 167, 0.2);
-    transition: transform 0.3s;
+    box-shadow: 0 4px 12px rgba(150, 70, 100, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .filme-1:hover,
 .filme-2:hover,
 .filme-3:hover {
     transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(150, 70, 100, 0.3);
 }
 
 /* Títulos dos filmes */
 .filmes h2 {
-    color: #f09bd0;
+    color: #c44d78;
     font-size: 21px;
     margin-bottom: 15px;
 }
@@ -108,35 +97,33 @@ main > h1 {
 .sinopse1,
 .sinopse2,
 .sinopse3 {
-    color: #e0d6e8;
     font-size: 14px;
     line-height: 1.6;
     text-align: justify;
+    color: #5c4650;
 }
 
 /* Rodapé */
 footer {
-    background-color: #0e0a13;
+    background-color: #d87093;
+    color: white;
     padding: 25px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 30px;
-    margin-top: 40px;
+    text-align: center;
+    margin-top: 30px;
 }
 
 footer p {
-    width: 100%;
-    text-align: center;
-    color: #e88ac4;
-    font-size: 14px;
+    font-size: 16px;
+    margin-bottom: 20px;
 }
 
+/* Logos das plataformas */
 footer img {
     width: 65px;
     height: 65px;
     object-fit: contain;
+    margin: 0 15px;
+    border-radius: 10px;
     transition: transform 0.3s;
 }
 
@@ -147,21 +134,23 @@ footer img:hover {
 /* Responsividade para celulares */
 @media (max-width: 600px) {
     .cabeçalho {
-        padding: 15px 20px;
+        flex-direction: column;
+        text-align: center;
     }
 
     .cabeçalho h1 {
-        font-size: 24px;
+        font-size: 28px;
     }
 
-    main {
-        padding: 25px 15px;
+    .filmes {
+        flex-direction: column;
+        align-items: center;
     }
 
     .filme-1,
     .filme-2,
     .filme-3 {
-        width: 100%;
+        width: 90%;
         max-width: 350px;
     }
 }
